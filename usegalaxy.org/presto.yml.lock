@@ -46,6 +46,7 @@ tools:
   - 1ed5b0772f98
   - 4049467b8bb8
   - 90315cb06d06
+  - a26f1d3382a3
   - de864d852bce
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
@@ -65,6 +66,7 @@ tools:
   - 36ad790eda96
   - 98b0b4c22e69
   - df0797c61790
+  - fa69b6752845
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
 - name: presto_filterseq
@@ -74,6 +76,7 @@ tools:
   - 33a09d40751f
   - 4a4e086f6e38
   - 7b102129b1e8
+  - d6a978ce14dd
   tool_panel_section_id: presto
   tool_panel_section_label: pRESTO
 - name: presto_collapseseq

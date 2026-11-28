@@ -9,12 +9,14 @@ tools:
   - 01c37e54e86e
   - 952abbc4b1de
   - c3ffb2c1e314
+  - e0bf4c323e9d
   - fb7068d30ec9
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_chicdifferentialtest
   owner: bgruening
   revisions:
+  - 047e75f47337
   - 45828071edc3
   - 57aeaf6b237d
   - 9d42a6133690
@@ -34,6 +36,7 @@ tools:
   owner: bgruening
   revisions:
   - 013e53ccc7ac
+  - 84ebde3dbe86
   - '920526260066'
   - b9ab56aecd18
   - f47ac4a0b337
@@ -66,9 +69,37 @@ tools:
   - f881c94fb3b3
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
+- name: hicexplorer_chicqualitycontrol
+  owner: bgruening
+  revisions:
+  - 9ea228a9afc8
+  - a63e9713c39d
+  - b892fa1fcaec
+  - f6a169b5e43b
+  tool_panel_section_id: hicexplorer
+  tool_panel_section_label: HiCExplorer
+- name: hicexplorer_chicsignificantinteractions
+  owner: bgruening
+  revisions:
+  - 45a386d18509
+  - 640e0e45518a
+  - f8320df1866b
+  - ff1af7bac1cb
+  tool_panel_section_id: hicexplorer
+  tool_panel_section_label: HiCExplorer
+- name: hicexplorer_chicviewpoint
+  owner: bgruening
+  revisions:
+  - 37125838e360
+  - 40fee49bc6c3
+  - c4ed35f4f77f
+  - f881c94fb3b3
+  tool_panel_section_id: hicexplorer
+  tool_panel_section_label: HiCExplorer
 - name: hicexplorer_chicviewpointbackgroundmodel
   owner: bgruening
   revisions:
+  - 462f7a0c85f6
   - 6f8debcf2ac9
   - 9d02f1819e81
   - c354255ff705
@@ -108,6 +139,7 @@ tools:
   - 0f611e7d7858
   - a4c13ddcc8ee
   - d9967770de96
+  - dae4cf95691d
   - ed2cca6b5de4
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
@@ -127,6 +159,7 @@ tools:
   - 4401ed529d2c
   - 87eb9c58cd19
   - a315574104c6
+  - bdf5f2a9128c
   tool_panel_section_id: hicexplorer
   tool_panel_section_label: HiCExplorer
 - name: hicexplorer_hicconvertformat
@@ -134,6 +167,7 @@ tools:
   revisions:
   - 2ba6cee8e4db
   - 574f295b5ba4
+  - 5bc3e1ae21be
   - a83732c79949
   - c0737631eea1
   tool_panel_section_id: hicexplorer
@@ -142,6 +176,7 @@ tools:
   owner: bgruening
   revisions:
   - 30d7390bc918
+  - 5710678db4bf
   - 62b720dceb56
   - 937b7b9832d0
   - ea19190ce5e0
@@ -313,6 +348,7 @@ tools:
   owner: bgruening
   revisions:
   - 21d859ad4502
+  - 23a221670b8d
   - 5cbd7a902a8d
   - b13e7a200525
   - ea8fb5e899e8
