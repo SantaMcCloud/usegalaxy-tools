@@ -14,6 +14,7 @@ tools:
 - name: vcfdistance
   owner: devteam
   revisions:
+  - 359c94784f55
   - 48e458c721b3
   - 5822b40f3037
   tool_panel_section_id: vcf_bcf
@@ -45,6 +46,7 @@ tools:
   owner: devteam
   revisions:
   - 12b570dd0bc5
+  - 14cf0e143a0b
   - 6257ee3b50d3
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -53,6 +55,7 @@ tools:
   revisions:
   - 17096387c0e6
   - d226a7327946
+  - e87a701d9452
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfleftalign
@@ -74,11 +77,13 @@ tools:
   revisions:
   - a60ae8af21a1
   - f5653ed90dfd
+  - fb57e663bc4a
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfgeno2haplo
   owner: devteam
   revisions:
+  - 1f387bdec36f
   - a3dea556218d
   - b890055e07bd
   tool_panel_section_id: vcf_bcf
@@ -86,6 +91,7 @@ tools:
 - name: vcfflatten
   owner: devteam
   revisions:
+  - 4ab2e9409403
   - b24e368ae7b1
   - f285aa6bdcfb
   tool_panel_section_id: vcf_bcf
@@ -107,12 +113,14 @@ tools:
   owner: devteam
   revisions:
   - 254f285dbaaa
+  - 4e363d204ff6
   - f1852ecef841
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfcombine
   owner: devteam
   revisions:
+  - 0c3033cc02fe
   - 1f0ba67cc85a
   - 53edb91ed051
   tool_panel_section_id: vcf_bcf
@@ -123,6 +131,7 @@ tools:
   - 2968c6916579
   - 5e850c85ba32
   - aa8e8c96ca06
+  - f5dd85e03c55
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfbreakcreatemulti
@@ -130,6 +139,7 @@ tools:
   revisions:
   - 690b1d846263
   - 9fd5d91eb91b
+  - cc80a3aca4bf
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: vcfbedintersect
@@ -142,6 +152,7 @@ tools:
 - name: vcfannotategenotypes
   owner: devteam
   revisions:
+  - 3eacf0e5afd4
   - 70bc6ced57f7
   - 84959112d9a6
   tool_panel_section_id: vcf_bcf
@@ -164,6 +175,7 @@ tools:
   owner: devteam
   revisions:
   - 6ea73d6151ec
+  - 6f12c4ce6c8c
   - afc0ba768690
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -171,6 +183,7 @@ tools:
   owner: devteam
   revisions:
   - 285060661b45
+  - b6980d022240
   - e92b3c0f9224
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
@@ -211,6 +224,7 @@ tools:
   - 5fce85148ed1
   - a850902cac64
   - c9c5718edc19
+  - caa6224bafa9
   - e53501abf992
   - fc19c09a8beb
   - fdec14f69010
@@ -329,6 +343,7 @@ tools:
   - 3e0e55c628b8
   - 5b006286a458
   - 7cb9d0f396c3
+  - 8a617658cabe
   - 9473302f4588
   - af163c712539
   - b84fda8ebef0
@@ -355,6 +370,7 @@ tools:
 - name: bcftools_plugin_fill_tags
   owner: iuc
   revisions:
+  - 126441030fe2
   - 1fd34b10d28e
   - 444e6a756c35
   - 450a265f92e8
@@ -485,6 +501,7 @@ tools:
   - e0a856def0b0
   - eed37e76acd1
   - f544f71adb73
+  - f85eb1b3d863
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
 - name: bcftools_mpileup
@@ -496,6 +513,7 @@ tools:
   - 43f0efd586c4
   - 56556e1267de
   - 5660b21a0dbd
+  - 61b171ed53b5
   - a0c219ecb5e7
   - bf533509c5b6
   - ce9396ddcb2b
@@ -600,6 +618,7 @@ tools:
   - 4935320a59a8
   - 55c0e906c14c
   - 68736d355615
+  - 6b6eaa54a4ff
   - 7291189e98b4
   - 7887b9d94c05
   - 8bb5efd7a3dd
@@ -613,6 +632,7 @@ tools:
   revisions:
   - 26b8544f015e
   - '365325116147'
+  - 63f55d6d027d
   - 68fec03a63b7
   - 7fe09ad6a939
   - c43399f161f4
@@ -635,6 +655,7 @@ tools:
   - 7b4454382d39
   - 91c1e57d5c7f
   - 9243f0e24906
+  - b303ce48d7d3
   - fd1030bc93d9
   tool_panel_section_id: vcf_bcf
   tool_panel_section_label: VCF/BCF
